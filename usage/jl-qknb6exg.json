@@ -1,7 +1,7 @@
 {
   "userName": "JL",
   "userKey": "jl",
-  "generatedAt": "2026-11-25T21:05:59.003Z",
+  "generatedAt": "2026-12-01T18:26:02.275Z",
   "days": [
     {
       "date": "2026-07-10",
@@ -1096,11 +1096,50 @@
     {
       "date": "2026-11-25",
       "toolsUsed": {
-        "draft": 1
+        "draft": 1,
+        "error": 1
       },
       "sessions": 1,
       "firstActiveAt": 1795640753993,
-      "lastActiveAt": 1795640754329,
+      "lastActiveAt": 1795641060944,
+      "tokens": {
+        "gemini-flash-latest": {
+          "promptTokens": 9014,
+          "candidatesTokens": 1424,
+          "calls": 3
+        }
+      },
+      "tokensByTool": {
+        "draft": {
+          "gemini-flash-latest": {
+            "promptTokens": 2514,
+            "candidatesTokens": 958,
+            "calls": 2
+          }
+        },
+        "error": {
+          "gemini-flash-latest": {
+            "promptTokens": 6500,
+            "candidatesTokens": 466,
+            "calls": 1
+          }
+        }
+      },
+      "estCostUSD": 0.001103,
+      "drafts": {
+        "byType": {},
+        "byTemplate": {},
+        "total": 0
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "toolsUsed": {
+        "draft_templates": 1
+      },
+      "sessions": 1,
+      "firstActiveAt": 1796149557264,
+      "lastActiveAt": 1796149560477,
       "tokens": {},
       "tokensByTool": {},
       "estCostUSD": 0,
@@ -1117,7 +1156,7 @@
     "kernelVersion": "v3-2026-10-20-2013-e96510b",
     "kernelStamped": true,
     "installedAt": "2026-07-10T13:27:22.388Z",
-    "lastSeenAt": "2026-11-25T21:05:59.314Z",
+    "lastSeenAt": "2026-12-01T18:26:02.600Z",
     "settings": {
       "ai_model": "gemini-flash-latest",
       "ai_temperature": 1,
@@ -1586,13 +1625,13 @@
       "focus_flow": "2026-11-24T21:17:08.240Z"
     },
     "stats": {
-      "totalActiveDays": 32,
-      "docsReviewed": 32,
-      "draftsCreated": 21,
-      "errorsFixed": 25,
+      "totalActiveDays": 33,
+      "docsReviewed": 33,
+      "draftsCreated": 22,
+      "errorsFixed": 28,
       "risksFound": 12,
-      "hoursSaved": 16,
-      "currentStreak": 2
+      "hoursSaved": 16.5,
+      "currentStreak": 1
     },
     "dashboardApps": [
       "auto_emailer",
