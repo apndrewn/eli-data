@@ -1,7 +1,7 @@
 {
   "userName": "AR",
   "userKey": "ar",
-  "generatedAt": "2026-12-03T21:55:13.687Z",
+  "generatedAt": "2026-12-04T20:38:06.216Z",
   "days": [
     {
       "date": "2026-06-30",
@@ -3052,26 +3052,26 @@
     {
       "date": "2026-12-03",
       "toolsUsed": {
-        "legal_review": 1,
-        "review_redlines": 1,
+        "legal_review": 2,
+        "review_redlines": 2,
         "ask_dock": 1
       },
       "sessions": 2,
       "firstActiveAt": 1796321323038,
-      "lastActiveAt": 1796334908667,
+      "lastActiveAt": 1796337215009,
       "tokens": {
         "gemini-flash-latest": {
-          "promptTokens": 184998,
-          "candidatesTokens": 19008,
-          "calls": 133
+          "promptTokens": 362099,
+          "candidatesTokens": 34304,
+          "calls": 259
         }
       },
       "tokensByTool": {
         "review_redlines": {
           "gemini-flash-latest": {
-            "promptTokens": 156004,
-            "candidatesTokens": 13624,
-            "calls": 106
+            "promptTokens": 333105,
+            "candidatesTokens": 28920,
+            "calls": 232
           }
         },
         "ask_dock": {
@@ -3082,7 +3082,22 @@
           }
         }
       },
-      "estCostUSD": 0.019577,
+      "estCostUSD": 0.037449,
+      "drafts": {
+        "byType": {},
+        "byTemplate": {},
+        "total": 0
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "toolsUsed": {},
+      "sessions": 1,
+      "firstActiveAt": 1796416681201,
+      "lastActiveAt": 1796416681201,
+      "tokens": {},
+      "tokensByTool": {},
+      "estCostUSD": 0,
       "drafts": {
         "byType": {},
         "byTemplate": {},
@@ -3096,7 +3111,7 @@
     "kernelVersion": "v3-2026-10-20-2013-e96510b",
     "kernelStamped": true,
     "installedAt": "2026-06-30T18:29:18.400Z",
-    "lastSeenAt": "2026-12-03T21:55:13.975Z",
+    "lastSeenAt": "2026-12-04T20:38:06.555Z",
     "settings": {
       "ai_model": "gemini-flash-latest",
       "ai_temperature": 1,
@@ -3582,13 +3597,13 @@
       "t74": "2026-11-17T16:17:01.716Z"
     },
     "stats": {
-      "totalActiveDays": 73,
-      "docsReviewed": 111,
+      "totalActiveDays": 74,
+      "docsReviewed": 112,
       "draftsCreated": 79,
       "errorsFixed": 359,
       "risksFound": 23,
-      "hoursSaved": 55.5,
-      "currentStreak": 1
+      "hoursSaved": 56,
+      "currentStreak": 2
     },
     "dashboardApps": [
       "legal_review",
