@@ -1,7 +1,7 @@
 {
   "userName": "AR",
   "userKey": "ar",
-  "generatedAt": "2026-12-14T20:18:37.096Z",
+  "generatedAt": "2026-12-15T13:38:20.264Z",
   "days": [
     {
       "date": "2026-06-30",
@@ -3194,10 +3194,42 @@
     },
     {
       "date": "2026-12-14",
-      "toolsUsed": {},
+      "toolsUsed": {
+        "legal_review": 1,
+        "review_redlines": 1
+      },
       "sessions": 1,
       "firstActiveAt": 1797279511861,
-      "lastActiveAt": 1797279511861,
+      "lastActiveAt": 1797284843529,
+      "tokens": {
+        "gemini-flash-latest": {
+          "promptTokens": 141287,
+          "candidatesTokens": 19412,
+          "calls": 89
+        }
+      },
+      "tokensByTool": {
+        "review_redlines": {
+          "gemini-flash-latest": {
+            "promptTokens": 141287,
+            "candidatesTokens": 19412,
+            "calls": 89
+          }
+        }
+      },
+      "estCostUSD": 0.01642,
+      "drafts": {
+        "byType": {},
+        "byTemplate": {},
+        "total": 0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "toolsUsed": {},
+      "sessions": 1,
+      "firstActiveAt": 1797341895236,
+      "lastActiveAt": 1797341895236,
       "tokens": {},
       "tokensByTool": {},
       "estCostUSD": 0,
@@ -3214,7 +3246,7 @@
     "kernelVersion": "v3-2026-10-20-2013-e96510b",
     "kernelStamped": true,
     "installedAt": "2026-06-30T18:29:18.400Z",
-    "lastSeenAt": "2026-12-14T20:18:37.624Z",
+    "lastSeenAt": "2026-12-15T13:38:20.612Z",
     "settings": {
       "ai_model": "gemini-flash-latest",
       "ai_temperature": 1,
@@ -3700,13 +3732,13 @@
       "t74": "2026-11-17T16:17:01.716Z"
     },
     "stats": {
-      "totalActiveDays": 77,
-      "docsReviewed": 116,
+      "totalActiveDays": 78,
+      "docsReviewed": 117,
       "draftsCreated": 79,
       "errorsFixed": 359,
       "risksFound": 23,
-      "hoursSaved": 58,
-      "currentStreak": 1
+      "hoursSaved": 58.5,
+      "currentStreak": 2
     },
     "dashboardApps": [
       "legal_review",
