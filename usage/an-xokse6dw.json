@@ -1,7 +1,7 @@
 {
   "userName": "AN",
   "userKey": "an",
-  "generatedAt": "2026-12-11T03:35:32.213Z",
+  "generatedAt": "2026-12-16T15:20:16.769Z",
   "days": [
     {
       "date": "2026-07-29",
@@ -2339,9 +2339,45 @@
       "toolsUsed": {
         "draft": 1
       },
-      "sessions": 1,
+      "sessions": 2,
       "firstActiveAt": 1796960127203,
-      "lastActiveAt": 1796960127579,
+      "lastActiveAt": 1796960737828,
+      "tokens": {
+        "gemini-flash-latest": {
+          "promptTokens": 31022,
+          "candidatesTokens": 19666,
+          "calls": 5
+        }
+      },
+      "tokensByTool": {
+        "draft": {
+          "gemini-flash-latest": {
+            "promptTokens": 2778,
+            "candidatesTokens": 3073,
+            "calls": 2
+          }
+        },
+        "_unknown": {
+          "gemini-flash-latest": {
+            "promptTokens": 28244,
+            "candidatesTokens": 16593,
+            "calls": 3
+          }
+        }
+      },
+      "estCostUSD": 0.008226,
+      "drafts": {
+        "byType": {},
+        "byTemplate": {},
+        "total": 0
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "toolsUsed": {},
+      "sessions": 1,
+      "firstActiveAt": 1797434411759,
+      "lastActiveAt": 1797434411759,
       "tokens": {},
       "tokensByTool": {},
       "estCostUSD": 0,
@@ -2358,7 +2394,7 @@
     "kernelVersion": "v3-2026-10-20-2013-e96510b",
     "kernelStamped": true,
     "installedAt": "2026-07-29T14:09:25.615Z",
-    "lastSeenAt": "2026-12-11T03:35:32.516Z",
+    "lastSeenAt": "2026-12-16T15:20:16.992Z",
     "settings": {
       "ai_model": "gemini-flash-latest",
       "ai_temperature": 1,
@@ -2975,13 +3011,13 @@
       "focus_flow": "2026-11-24T13:40:38.361Z"
     },
     "stats": {
-      "totalActiveDays": 62,
+      "totalActiveDays": 63,
       "docsReviewed": 57,
-      "draftsCreated": 26,
+      "draftsCreated": 27,
       "errorsFixed": 142,
       "risksFound": 14,
       "hoursSaved": 28.5,
-      "currentStreak": 3
+      "currentStreak": 1
     },
     "dashboardApps": [
       "auto_emailer",
