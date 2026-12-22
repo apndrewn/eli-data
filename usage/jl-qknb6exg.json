@@ -1,7 +1,7 @@
 {
   "userName": "JL",
   "userKey": "jl",
-  "generatedAt": "2026-12-18T18:12:33.595Z",
+  "generatedAt": "2026-12-22T18:26:44.641Z",
   "days": [
     {
       "date": "2026-07-10",
@@ -1301,36 +1301,36 @@
     {
       "date": "2026-12-18",
       "toolsUsed": {
-        "error": 1,
+        "error": 2,
         "draft": 1
       },
       "sessions": 2,
       "firstActiveAt": 1797611945930,
-      "lastActiveAt": 1797617548895,
+      "lastActiveAt": 1797618610873,
       "tokens": {
         "gemini-flash-latest": {
-          "promptTokens": 8013,
-          "candidatesTokens": 1664,
-          "calls": 2
+          "promptTokens": 16926,
+          "candidatesTokens": 3558,
+          "calls": 5
         }
       },
       "tokensByTool": {
         "draft": {
           "gemini-flash-latest": {
-            "promptTokens": 2309,
-            "candidatesTokens": 980,
-            "calls": 1
+            "promptTokens": 4768,
+            "candidatesTokens": 2356,
+            "calls": 3
           }
         },
         "error": {
           "gemini-flash-latest": {
-            "promptTokens": 5704,
-            "candidatesTokens": 684,
-            "calls": 1
+            "promptTokens": 12158,
+            "candidatesTokens": 1202,
+            "calls": 2
           }
         }
       },
-      "estCostUSD": 0.0011,
+      "estCostUSD": 0.002337,
       "drafts": {
         "byType": {
           "non-disclosure agreement": 1
@@ -1340,6 +1340,23 @@
         },
         "total": 1
       }
+    },
+    {
+      "date": "2026-12-22",
+      "toolsUsed": {
+        "draft": 1
+      },
+      "sessions": 1,
+      "firstActiveAt": 1797963999630,
+      "lastActiveAt": 1797963999995,
+      "tokens": {},
+      "tokensByTool": {},
+      "estCostUSD": 0,
+      "drafts": {
+        "byType": {},
+        "byTemplate": {},
+        "total": 0
+      }
     }
   ],
   "fleet": {
@@ -1348,7 +1365,7 @@
     "kernelVersion": "v3-2026-10-20-2013-e96510b",
     "kernelStamped": true,
     "installedAt": "2026-07-10T13:27:22.388Z",
-    "lastSeenAt": "2026-12-18T18:12:33.855Z",
+    "lastSeenAt": "2026-12-22T18:26:45.008Z",
     "settings": {
       "ai_model": "gemini-flash-latest",
       "ai_temperature": 1,
@@ -1817,13 +1834,13 @@
       "focus_flow": "2026-11-24T21:17:08.240Z"
     },
     "stats": {
-      "totalActiveDays": 38,
-      "docsReviewed": 40,
-      "draftsCreated": 29,
-      "errorsFixed": 69,
+      "totalActiveDays": 39,
+      "docsReviewed": 41,
+      "draftsCreated": 30,
+      "errorsFixed": 76,
       "risksFound": 12,
-      "hoursSaved": 20,
-      "currentStreak": 2
+      "hoursSaved": 20.5,
+      "currentStreak": 1
     },
     "dashboardApps": [
       "auto_emailer",
