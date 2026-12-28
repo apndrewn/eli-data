@@ -1,7 +1,7 @@
 {
   "userName": "JL",
   "userKey": "jl",
-  "generatedAt": "2026-12-22T18:26:44.641Z",
+  "generatedAt": "2026-12-28T19:10:52.252Z",
   "days": [
     {
       "date": "2026-07-10",
@@ -1344,11 +1344,50 @@
     {
       "date": "2026-12-22",
       "toolsUsed": {
+        "draft": 2,
+        "error": 2
+      },
+      "sessions": 2,
+      "firstActiveAt": 1797963999630,
+      "lastActiveAt": 1797968269716,
+      "tokens": {
+        "gemini-flash-latest": {
+          "promptTokens": 14480,
+          "candidatesTokens": 4648,
+          "calls": 7
+        }
+      },
+      "tokensByTool": {
+        "draft": {
+          "gemini-flash-latest": {
+            "promptTokens": 5219,
+            "candidatesTokens": 2793,
+            "calls": 5
+          }
+        },
+        "error": {
+          "gemini-flash-latest": {
+            "promptTokens": 9261,
+            "candidatesTokens": 1855,
+            "calls": 2
+          }
+        }
+      },
+      "estCostUSD": 0.00248,
+      "drafts": {
+        "byType": {},
+        "byTemplate": {},
+        "total": 0
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "toolsUsed": {
         "draft": 1
       },
       "sessions": 1,
-      "firstActiveAt": 1797963999630,
-      "lastActiveAt": 1797963999995,
+      "firstActiveAt": 1798485047242,
+      "lastActiveAt": 1798485047573,
       "tokens": {},
       "tokensByTool": {},
       "estCostUSD": 0,
@@ -1365,7 +1404,7 @@
     "kernelVersion": "v3-2026-10-20-2013-e96510b",
     "kernelStamped": true,
     "installedAt": "2026-07-10T13:27:22.388Z",
-    "lastSeenAt": "2026-12-22T18:26:45.008Z",
+    "lastSeenAt": "2026-12-28T19:10:52.507Z",
     "settings": {
       "ai_model": "gemini-flash-latest",
       "ai_temperature": 1,
@@ -1834,12 +1873,12 @@
       "focus_flow": "2026-11-24T21:17:08.240Z"
     },
     "stats": {
-      "totalActiveDays": 39,
-      "docsReviewed": 41,
-      "draftsCreated": 30,
-      "errorsFixed": 76,
+      "totalActiveDays": 40,
+      "docsReviewed": 43,
+      "draftsCreated": 32,
+      "errorsFixed": 83,
       "risksFound": 12,
-      "hoursSaved": 20.5,
+      "hoursSaved": 21.5,
       "currentStreak": 1
     },
     "dashboardApps": [
